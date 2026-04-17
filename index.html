@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Mantenimiento de PC</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a2e, #16213e);
+  color: #eaeaea;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Título principal neon */
+h1 {
+  text-align: center;
+  font-size: 50px;
+  color: #0ff;
+  animation: neon 1s infinite alternate;
+}
+
+/* efecto neon */
+@keyframes neon {
+  from {
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+  }
+  to {
+    text-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+  }
+}
+
+/* subtítulos */
+h2 {
+  margin-top: 30px;
+  color: #00ffcc;
+  border-left: 5px solid #00ffcc;
+  padding-left: 10px;
+}
+
+/* animación crecer */
+.titulo-animado {
+  text-align: center;
+  animation: crecer 3s infinite;
+}
+
+@keyframes crecer {
+  0% { opacity: 0; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+/* contenedor de pasos */
+.paso {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0px 0px 15px rgba(0,255,255,0.2);
+  transition: transform 0.3s;
+}
+
+.paso:hover {
+  transform: scale(1.03);
+}
+
+/* imágenes */
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 15px 0;
+  box-shadow: 0px 0px 20px black;
+}
+
+/* párrafos */
+p {
+  line-height: 1.6;
+}
+
+/* texto que se mueve */
+.mover {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-bottom: 20px;
+}
+
+.mover span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: moverTexto 10s linear infinite;
+  color: yellow;
+  font-size: 20px;
+}
+
+@keyframes moverTexto {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="mover">
+  <span> Guía completa de mantenimiento de computadoras </span>
+</div>
+
+<h1>Manual de Mantenimiento</h1>
+
+<h2 class="titulo-animado">Cuida tu PC y mejora su rendimiento</h2>
+
+<div class="paso">
+    <h2>1. Limpieza de pantalla y periféricos</h2>
+    <p>Usa un paño de microfibra seco para quitar el polvo del monitor. Para el teclado, puedes usar aire comprimido o una brocha suave.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX_9zsFHQTgRt5eAPDZdEnjDZCuVHtjdWvXA&s">
+</div>
+
+<div class="paso">
+    <h2>2. Limpieza de la carcasa externa</h2>
+    <p>Pasa un trapo con alcohol isopropílico o agua por las partes plásticas para evitar acumulación de suciedad.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR952N-uwch5_MFg-Hya9mhOgoHjjLeiGZDYw&s">
+</div>
+
+<div class="paso">
+    <h2>3. Limpieza del polvo interno</h2>
+    <p>Abre la PC y usa aire comprimido para limpiar ventiladores y componentes internos sin tocarlos.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrx6tqcBoTj5GfOy-NeNUd6akPrOw2XKOahw&s">
+</div>
+
+<div class="paso">
+    <h2>4. Revisión de cables</h2>
+    <p>Verifica que todos los cables estén bien conectados y ordenados para mejorar el flujo de aire.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3EyyEYkXcl5uETc-a4T9k-pSoX_pktoGdtg&s">
+</div>
+
+<div class="paso">
+    <h2>5. Cambio de pasta térmica</h2>
+    <p>Cambia la pasta térmica si la PC se calienta demasiado para mejorar la disipación del calor.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIkowVV3jQ27XlfdaMrGE7XX1z_SxG9lWtmg&s">
+</div>
+
+</body>
+</html>
